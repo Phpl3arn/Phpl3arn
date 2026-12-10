@@ -27,6 +27,25 @@ My interests include artificial intelligence, automation, backend engineering, L
 | Infrastructure | Linux, Docker, Git, GitHub |
 | Security | Web Security, Vulnerability Research, Secure Coding |
 
+
+## Technology Ecosystem
+
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=python,js,ts,c,cpp,cs,go,php&theme=dark)](https://skillicons.dev)
+
+### Web Development
+
+[![Web](https://skillicons.dev/icons?i=react,nextjs,nodejs,html,css,tailwind,fastapi&theme=dark)](https://skillicons.dev)
+
+### Infrastructure and Databases
+
+[![Infrastructure](https://skillicons.dev/icons?i=linux,docker,git,github,postgres,aws,prisma&theme=dark)](https://skillicons.dev)
+
+### Development Environment
+
+[![Tools](https://skillicons.dev/icons?i=vscode,powershell,bash,kali,ubuntu,windows&theme=dark)](https://skillicons.dev)
+
 ## Featured Projects
 
 | Project | Focus |
