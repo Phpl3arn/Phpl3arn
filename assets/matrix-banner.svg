@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#030906"/>
+<g font-family="monospace">
+<text x='0' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='3s' begin='0s' repeatCount='indefinite'/></text>
+<text x='30' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='4s' begin='-1s' repeatCount='indefinite'/></text>
+<text x='60' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='5s' begin='-2s' repeatCount='indefinite'/></text>
+<text x='90' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='6s' begin='-3s' repeatCount='indefinite'/></text>
+<text x='120' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='7s' begin='-4s' repeatCount='indefinite'/></text>
+<text x='150' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='8s' begin='-5s' repeatCount='indefinite'/></text>
+<text x='180' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='9s' begin='-6s' repeatCount='indefinite'/></text>
+<text x='210' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='3s' begin='-7s' repeatCount='indefinite'/></text>
+<text x='240' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='4s' begin='-8s' repeatCount='indefinite'/></text>
+<text x='270' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='5s' begin='0s' repeatCount='indefinite'/></text>
+<text x='300' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='6s' begin='-1s' repeatCount='indefinite'/></text>
+<text x='330' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='7s' begin='-2s' repeatCount='indefinite'/></text>
+<text x='360' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='8s' begin='-3s' repeatCount='indefinite'/></text>
+<text x='390' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='9s' begin='-4s' repeatCount='indefinite'/></text>
+<text x='420' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='3s' begin='-5s' repeatCount='indefinite'/></text>
+<text x='450' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='4s' begin='-6s' repeatCount='indefinite'/></text>
+<text x='480' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='5s' begin='-7s' repeatCount='indefinite'/></text>
+<text x='510' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='6s' begin='-8s' repeatCount='indefinite'/></text>
+<text x='540' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='7s' begin='0s' repeatCount='indefinite'/></text>
+<text x='570' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='8s' begin='-1s' repeatCount='indefinite'/></text>
+<text x='600' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='9s' begin='-2s' repeatCount='indefinite'/></text>
+<text x='630' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='3s' begin='-3s' repeatCount='indefinite'/></text>
+<text x='660' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='4s' begin='-4s' repeatCount='indefinite'/></text>
+<text x='690' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='5s' begin='-5s' repeatCount='indefinite'/></text>
+<text x='720' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='6s' begin='-6s' repeatCount='indefinite'/></text>
+<text x='750' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='7s' begin='-7s' repeatCount='indefinite'/></text>
+<text x='780' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='8s' begin='-8s' repeatCount='indefinite'/></text>
+<text x='810' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='9s' begin='0s' repeatCount='indefinite'/></text>
+<text x='840' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='3s' begin='-1s' repeatCount='indefinite'/></text>
+<text x='870' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='4s' begin='-2s' repeatCount='indefinite'/></text>
+<text x='900' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='5s' begin='-3s' repeatCount='indefinite'/></text>
+<text x='930' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='6s' begin='-4s' repeatCount='indefinite'/></text>
+<text x='960' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='7s' begin='-5s' repeatCount='indefinite'/></text>
+<text x='990' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='8s' begin='-6s' repeatCount='indefinite'/></text>
+<text x='1020' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='9s' begin='-7s' repeatCount='indefinite'/></text>
+<text x='1050' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='3s' begin='-8s' repeatCount='indefinite'/></text>
+<text x='1080' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='4s' begin='0s' repeatCount='indefinite'/></text>
+<text x='1110' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='5s' begin='-1s' repeatCount='indefinite'/></text>
+<text x='1140' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='6s' begin='-2s' repeatCount='indefinite'/></text>
+<text x='1170' y='0' fill='#00ff66' opacity='0.24' font-size='16'>10110101001<animate attributeName='y' from='-100' to='340' dur='7s' begin='-3s' repeatCount='indefinite'/></text>
+</g>
+<rect x="70" y="55" width="1060" height="190" rx="12" fill="#050b08" fill-opacity="0.95" stroke="#00b85c"/>
+<g font-family="monospace" text-anchor="middle">
+<text x="600" y="92" font-size="18" fill="#00ff88">SYSTEM ONLINE // PHPL3ARN</text>
+<text x="600" y="150" font-size="52" font-weight="bold" fill="#f2fff6">ARDA INCEOGLU</text>
+<text x="600" y="190" font-size="21" fill="#00e676">SOFTWARE DEVELOPMENT | AI | CYBERSECURITY</text>
+<text x="600" y="220" font-size="16" fill="#a4b9aa">BUILD. RESEARCH. SECURE.</text>
+</g>
+</svg>
