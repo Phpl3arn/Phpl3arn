@@ -70,3 +70,13 @@ Open to software development opportunities, technical collaboration, open-source
 BUILD / RESEARCH / SECURE
 
 </div>
+
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Phpl3arn/Phpl3arn/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Phpl3arn/Phpl3arn/output/github-snake.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Phpl3arn/Phpl3arn/output/github-snake.svg">
+  </picture>
+</p>
