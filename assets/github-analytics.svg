@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+<rect width="900" height="470" rx="16" fill="#050b08"/>
+<rect x="1" y="1" width="898" height="468" rx="16" fill="none" stroke="#238636"/>
+<g font-family="monospace">
+<text x="30" y="40" fill="#39ff88" font-size="23">PHPL3ARN // GITHUB ANALYTICS</text>
+<rect x="30" y="65" width="265" height="85" rx="8" fill="#0b1710" stroke="#234533"/>
+<text x="45" y="100" fill="#39ff88" font-size="28">22</text>
+<text x="45" y="127" fill="#b2c8bb" font-size="14">Public repositories</text>
+<rect x="315" y="65" width="265" height="85" rx="8" fill="#0b1710" stroke="#234533"/>
+<text x="330" y="100" fill="#39ff88" font-size="28">19</text>
+<text x="330" y="127" fill="#b2c8bb" font-size="14">Original repositories</text>
+<rect x="600" y="65" width="265" height="85" rx="8" fill="#0b1710" stroke="#234533"/>
+<text x="615" y="100" fill="#39ff88" font-size="28">6</text>
+<text x="615" y="127" fill="#b2c8bb" font-size="14">Followers</text>
+<rect x="30" y="165" width="265" height="85" rx="8" fill="#0b1710" stroke="#234533"/>
+<text x="45" y="200" fill="#39ff88" font-size="28">21</text>
+<text x="45" y="227" fill="#b2c8bb" font-size="14">Following</text>
+<rect x="315" y="165" width="265" height="85" rx="8" fill="#0b1710" stroke="#234533"/>
+<text x="330" y="200" fill="#39ff88" font-size="28">1</text>
+<text x="330" y="227" fill="#b2c8bb" font-size="14">Public stars</text>
+<rect x="600" y="165" width="265" height="85" rx="8" fill="#0b1710" stroke="#234533"/>
+<text x="615" y="200" fill="#39ff88" font-size="28">2022</text>
+<text x="615" y="227" fill="#b2c8bb" font-size="14">Member since</text>
+<text x="30" y="290" fill="#39ff88" font-size="18">PRIMARY LANGUAGES BY REPOSITORY</text>
+<text x="30" y="324" fill="#d2e8da" font-size="14">Python</text>
+<rect x="180" y="310" width="420" height="16" rx="4" fill="#238636"/>
+<text x="610" y="324" fill="#39ff88" font-size="13">8</text>
+<text x="30" y="351" fill="#d2e8da" font-size="14">C</text>
+<rect x="180" y="337" width="105" height="16" rx="4" fill="#238636"/>
+<text x="295" y="351" fill="#39ff88" font-size="13">2</text>
+<text x="30" y="378" fill="#d2e8da" font-size="14">Jupyter Notebook</text>
+<rect x="180" y="364" width="52" height="16" rx="4" fill="#238636"/>
+<text x="242" y="378" fill="#39ff88" font-size="13">1</text>
+<text x="30" y="405" fill="#d2e8da" font-size="14">Go</text>
+<rect x="180" y="391" width="52" height="16" rx="4" fill="#238636"/>
+<text x="242" y="405" fill="#39ff88" font-size="13">1</text>
+<text x="30" y="450" font-size="12" fill="#8baf98">DATA SOURCE: GITHUB API | UPDATED: 2026-12-10 UTC</text>
+</g></svg>
