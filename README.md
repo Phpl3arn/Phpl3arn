@@ -80,3 +80,10 @@ BUILD / RESEARCH / SECURE
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Phpl3arn/Phpl3arn/output/github-snake.svg">
   </picture>
 </p>
+
+
+## GitHub Analytics
+
+<p align="center">
+  <img src="./assets/github-analytics.svg" width="100%" alt="Real GitHub analytics"/>
+</p>
