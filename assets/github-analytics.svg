@@ -24,15 +24,15 @@
 <text x="30" y="290" fill="#39ff88" font-size="18">PRIMARY LANGUAGES BY REPOSITORY</text>
 <text x="30" y="324" fill="#d2e8da" font-size="14">Python</text>
 <rect x="180" y="310" width="420" height="16" rx="4" fill="#238636"/>
-<text x="610" y="324" fill="#39ff88" font-size="13">8</text>
+<text x="610" y="324" fill="#39ff88" font-size="13">9</text>
 <text x="30" y="351" fill="#d2e8da" font-size="14">C</text>
-<rect x="180" y="337" width="105" height="16" rx="4" fill="#238636"/>
-<text x="295" y="351" fill="#39ff88" font-size="13">2</text>
+<rect x="180" y="337" width="93" height="16" rx="4" fill="#238636"/>
+<text x="283" y="351" fill="#39ff88" font-size="13">2</text>
 <text x="30" y="378" fill="#d2e8da" font-size="14">Jupyter Notebook</text>
-<rect x="180" y="364" width="52" height="16" rx="4" fill="#238636"/>
-<text x="242" y="378" fill="#39ff88" font-size="13">1</text>
+<rect x="180" y="364" width="46" height="16" rx="4" fill="#238636"/>
+<text x="236" y="378" fill="#39ff88" font-size="13">1</text>
 <text x="30" y="405" fill="#d2e8da" font-size="14">Go</text>
-<rect x="180" y="391" width="52" height="16" rx="4" fill="#238636"/>
-<text x="242" y="405" fill="#39ff88" font-size="13">1</text>
+<rect x="180" y="391" width="46" height="16" rx="4" fill="#238636"/>
+<text x="236" y="405" fill="#39ff88" font-size="13">1</text>
 <text x="30" y="450" font-size="12" fill="#8baf98">DATA SOURCE: GITHUB API | UPDATED: 2026-12-10 UTC</text>
 </g></svg>
